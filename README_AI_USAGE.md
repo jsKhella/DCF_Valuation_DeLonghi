@@ -39,10 +39,6 @@ Each AI worker has narrow permissions. For example, the workers that write code 
 7. **Polished versions are checked too.** The PDF, web page and Excel dashboard are filled from sealed results, then re-read and compared number by number with the report.
 8. **Full record.** Every error, retry, workaround and deviation is listed in the report's Run record, problems first.
 
-## You can check it yourself
-
-The 'Reproducibility' folder has the final code of every step in the order it ran, plus the exact software versions. `get_data.py` fetches the public sources, and `reproduce.py` re-runs everything from scratch and compares every number. It ends with **REPRODUCED**, or it lists exactly what differs.
-
 ## How the system keeps improving
 
 CURIOSITY has gone through 16 versions so far. It has 363 automatic self-tests that must all pass before any new version is released. After each real run (seven so far), a separate "R&D workshop" of AI agents studies every problem in the run's log and proposes fixes, each with a test proving the bug before and the fix after. No fix goes in without my approval.
